@@ -1,0 +1,3 @@
+transcript	cds conserved ave
+utr conserved ave
+NM_001379153	0.003	0.0

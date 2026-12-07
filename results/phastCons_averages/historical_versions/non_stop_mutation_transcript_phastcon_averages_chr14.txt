@@ -1,0 +1,4 @@
+transcript	location	direction	cds phastcons average	utr phastcons average
+NM_001077352	22901729	-	0.17	0.23
+NM_138331	21058357	+	0.529	0.0
+NM_145165	64932230	+	0.971	0.419
